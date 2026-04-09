@@ -6,7 +6,7 @@ import sys
 pygame.init()
 WIDTH, HEIGHT = 900, 600
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("Game Hub - Casino Edition")
+pygame.display.set_caption("Game Hub")
 clock = pygame.time.Clock()
 FPS = 60
 
